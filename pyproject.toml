@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-milvus"
+name = "iflow-mcp_mcp-server-milvus"
 version = "0.1.1"
 description = "MCP server for Milvus"
 readme = "README.md"
